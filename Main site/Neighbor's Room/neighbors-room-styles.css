@@ -1,0 +1,197 @@
+@font-face {
+    font-family: 'OMORI_GAME';
+    font-style: 'sans-serif';
+    font-weight: normal;
+    src: url('OMORI_GAME.TTF');
+}
+body {
+    background-image: url("Neighbors room background.png"); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #a168f9;
+     min-height: 100vh;
+    font-family: 'OMORI_GAME'; 
+    text-align: center;
+    scroll-behavior: smooth;
+    color: #000000; 
+    margin: 0;
+    padding: 0;
+}
+
+.dialogue-box{ 
+    font-size: 28px;
+    line-height: 1.2;
+    margin-top: 18px;
+    min-height: 80px;
+}
+
+.typewriter {
+  overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: .15em solid black; /* The typewriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto 0 0; /* Keeps the typewriter effect aligned to the left */
+  text-align: left; /* Align the text to the left */
+  letter-spacing: .15em; /* Adjust as needed */
+  animation: 
+    typing 3s steps(26, end),
+    blink-caret .75s step-end infinite;
+}
+
+/* The typing effect */
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100%}
+}
+
+/* The typewriter cursor effect */
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  100% { border-color: white; }
+
+}
+
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    position: relative;
+  }
+
+
+  h1 {
+    font-size: 18px;
+  }
+
+
+  h2 {
+    font-size: 16px;
+  }
+
+
+  h3 {
+    font-size: 14px;
+  }
+
+
+  h4 {
+    font-size: 12px;
+  }
+
+
+  p {
+    font-size: 10px;
+  }
+
+
+  .dialogue-box {
+    font-size: 22px;
+  }
+}
+
+.dialogue-box{
+    font-size: 28px;
+    line-height: 1.2;
+    margin-top: 18px;
+    min-height: 80px;
+}
+
+
+.paper {
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+    min-width: 300px;
+    height: 480px;
+    margin: 0 auto;
+    background: #fafafa;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.3);
+    overflow: hidden;
+}
+.paper:before {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0; left: 0;
+    width: 60px;
+    background: radial-gradient(#fafafa 6px, #fafafa 7px) repeat-y;
+    background-size: 30px 30px;
+    border-right: 3px solid #ed2121;
+    box-sizing: border-box;
+}
+
+.paper-content {
+    position: absolute;
+    top: 30px; right: 0; bottom: 30px; left: 60px;
+    background: linear-gradient(transparent, transparent 28px, #91D1D3 28px);
+    background-size: 30px 30px;
+}
+
+.paper-content textarea {
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    max-height: 100%;
+    line-height: 30px;
+    padding: 0 10px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: mediumblue;
+    font-size: 18px;
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+footer {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 12px;
+    color: rgba(0,0,0,.6);
+}
+footer a {
+    color: rgba(255,255,255,.8);
+} 
+
+a { 
+    text-decoration: none
+}
+
+ul {
+  list-style-type: none; 
+  margin: 0;             
+  padding: 0;           
+}
+.right-text{
+ text-align: right;
+ padding-right: 20px;
+}
+
+.left-text{
+ text-align: left;
+ padding-left: 50px;
+}
+
+.other-other-left-text{
+ text-align: left;
+ padding-left: 20px;
+}
+
+.other-left-text{ /*for the music player itself*/
+ text-align: left;
+}
+
+
+a, 
+a:visited,
+a:hover,
+a:active {
+    color:#000000
+}
+
+a {
+  display: inline-block; 
+}
